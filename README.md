@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" alt="RigKeeper – one-click PC check" width="900">
+  <img src="assets/screenshots/scan.png" alt="RigKeeper – one-click PC check" width="900">
 </p>
 
 ---
@@ -46,8 +46,8 @@ roll back a driver that made your PC less stable.
 ## 🚀 Features
 
 - 🩺 **One-click PC check** – drivers, graphics card, game components, programs, disks, battery and system crashes in a single scan,
-  with a **0–100 score** and a to-do list where every item has a button that fixes it
-- 🪄 **Fix everything** – one confirmation and RigKeeper works through the to-do list by itself: drivers, graphics
+  with a **score in %** and a short to-do list – a simple app with just three screens: Scan, Updates and Tools
+- 🪄 **Update all** – one click and RigKeeper works through the to-do list by itself: drivers, graphics
   driver, game components, programs, device errors, disk cleanup and a fresh driver backup
 - 🔍 **Driver updates** – finds outdated, missing or faulty drivers and installs **certified, digitally signed drivers
   published by hardware manufacturers**; one driver or all of them at once
@@ -56,8 +56,8 @@ roll back a driver that made your PC less stable.
 - 🎮 **Game components** – Visual C++ Redistributables, DirectX, .NET, XNA, OpenAL, PhysX, WebView2 and Vulkan,
   installed from official packages (PhysX is offered only on PCs with an NVIDIA card)
 - 📦 **Program updates** – finds newer versions of your installed programs (7-Zip, VLC, Notepad++, Git…) in Microsoft's
-  official package catalog and updates them silently; ignore the ones you want to keep as they are, or let selected
-  programs update automatically in the background (self-updating apps like Edge or game launchers are skipped)
+  official package catalog and updates them silently; drivers, programs and game components share **one list**
+  (self-updating apps like Edge or game launchers are skipped)
 - 🧬 **BIOS check** – shows your BIOS version and date and links to a newer one; owners of **Intel 13th/14th gen**
   CPUs get a clear warning when the BIOS lacks Intel's instability fix (microcode 0x12F)
 - 🛡️ **Stability Guard** – saves your current driver before every update and watches the system log for 3, 7 or 14 days
@@ -76,12 +76,15 @@ roll back a driver that made your PC less stable.
 - 📋 **PC health report** – disk condition, free space, battery wear, recent crashes and antivirus status,
   exportable as an HTML report (handy for a repair shop)
 - ⏪ **Safe by default** – a restore point before changes, driver backups, full history of every operation
-- 🔔 **Runs quietly in the background** – starts with Windows, sits in the system tray, checks drivers and programs
-  once a day and notifies you only when there's something to do
+- 🤖 **Automatic updates in the background** – one switch: programs and drivers update themselves while you're away
+  from the PC – never during a game, a full-screen video or on battery, always with a restore point first and never
+  with an automatic restart; graphics driver and BIOS stay in your hands. Once a week it also clears temporary files
+- 🔔 **Runs quietly** – starts with Windows, shows the PC's state as a coloured dot on the tray icon and sends
+  at most one notification a day, plus a weekly summary
 - 🔄 **Signed automatic updates** – RigKeeper updates itself at startup; every new version is verified with a digital
   signature before it is installed
 - 🐞 **Report a problem** – one click packs logs and system info (no personal data) into a single file for the author
-- 🌙 **Dark & light mode** – follows your Windows theme automatically
+- 🌙 **Dark & light mode, 5 colours** – follows your Windows theme automatically
 - 🌍 **7 languages** – English, Polski, Deutsch, Français, Español, Українська, Nederlands (picked automatically)
 - 💸 **100% free** – no ads, no trials, no hidden paywall
 
@@ -93,12 +96,8 @@ roll back a driver that made your PC less stable.
 </picture>
 
 <p align="center">
-  <img src="assets/screenshots/drivers.png" alt="Driver updates" width="49%">
-  <img src="assets/screenshots/programs.png" alt="Program updates" width="49%">
-</p>
-<p align="center">
-  <img src="assets/screenshots/cleanup.png" alt="Disk cleanup" width="49%">
-  <img src="assets/screenshots/bios.png" alt="BIOS check" width="49%">
+  <img src="assets/screenshots/updates.png" alt="Updates – drivers, programs and game components on one list" width="49%">
+  <img src="assets/screenshots/tools.png" alt="Tools" width="49%">
 </p>
 
 ## 📦 Download
