@@ -71,6 +71,10 @@ roll back a driver that made your PC less stable.
   error reports and the Recycle Bin; shows how much space you'll get back before deleting anything
 - 🚀 **Startup manager** – turn programs that launch with Windows on or off (the same switch Task Manager uses),
   see how long Windows takes to start and which programs slow it down
+- ⏻ **Shutdown timer** – shut down or restart the PC after a set time, at a set hour, or once it has been idle
+  for a while (waits for downloads, videos and games to finish); also right from the tray icon menu
+- 📊 **What's taking up space** – the largest folders and files on a disk, so you can decide what to delete
+- 🌡️ **Live GPU temperature** – temperature, load, memory and fan speed of NVIDIA graphics cards
 - 💾 **Reinstall Kit** – put your drivers, game components, program list and settings on a USB drive and restore
   everything after reinstalling Windows
 - 📋 **PC health report** – disk condition, free space, battery wear, recent crashes and antivirus status,
